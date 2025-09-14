@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+dist/
+
+# environment files
+.env
+
+# Firebase service account (do not upload!)
+server/firebaseServiceAccount.json
+
